@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+/.pnp
+.pnp.js
+.vscode/
+.idea/
+.DS_Store
+*.tar.gz

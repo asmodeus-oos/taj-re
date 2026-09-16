@@ -1,0 +1,30 @@
+{
+  "header": "Storefront",
+  "home": "Home",
+  "status": {
+    "open": "OPEN",
+    "closed": "CLOSED"
+  },
+  "cart": "Cart",
+  "items": "items",
+  "cartBar": "Cart Bar",
+  "viewCart": "View Cart",
+  "yourCart": "Your Cart",
+  "cartEmpty": "Your cart is empty.",
+  "total": "Total",
+  "clearCart": "Clear Cart",
+  "cancel": "Cancel",
+  "addToCart": "Add to Cart",
+  "checkout": "Checkout",
+  "totalAmount": "Total Amount",
+  "processing": "Processing…",
+  "payNow": "Pay Now",
+  "search": "Search",
+  "searchPlaceholder": "Search menu...",
+  "pageNotFound": "Page Not Found",
+  "verifyingPayment": "Verifying payment…",
+  "paymentSuccess": "Payment successful!",
+  "paymentFailed": "Payment failed.",
+  "continueShopping": "Continue Shopping",
+  "tryAgain": "Try Again"
+}

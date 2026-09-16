@@ -1,0 +1,7 @@
+module.exports = {
+  "env": {
+    "PAYMOB_API_KEY": "YOUR_SANDBOX_API_KEY",
+    "PAYMOB_INTEGRATION_ID": "YOUR_INTEGRATION_ID",
+    "PAYMOB_HMAC": "YOUR_HMAC_SECRET"
+  }
+};

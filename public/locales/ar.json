@@ -1,0 +1,30 @@
+{
+  "header": "واجهة المتجر",
+  "home": "الرئيسية",
+  "status": {
+    "open": "مفتوح",
+    "closed": "مغلق"
+  },
+  "cart": "عربة التسوق",
+  "items": "العناصر",
+  "cartBar": "شريط السلة",
+  "viewCart": "عرض السلة",
+  "yourCart": "سلة التسوق الخاصة بك",
+  "cartEmpty": "سلة التسوق فارغة.",
+  "total": "الإجمالي",
+  "clearCart": "إفراغ السلة",
+  "cancel": "إلغاء",
+  "addToCart": "أضف إلى السلة",
+  "checkout": "إتمام الطلب",
+  "totalAmount": "المبلغ الكلي",
+  "processing": "جاري المعالجة…",
+  "payNow": "ادفع الآن",
+  "search": "بحث",
+  "searchPlaceholder": "ابحث في القائمة...",
+  "pageNotFound": "الصفحة غير موجودة",
+  "verifyingPayment": "جاري تحقق الدفع…",
+  "paymentSuccess": "تم الدفع بنجاح!",
+  "paymentFailed": "فشل الدفع.",
+  "continueShopping": "متابعة التسوق",
+  "tryAgain": "حاول مرة أخرى"
+}
